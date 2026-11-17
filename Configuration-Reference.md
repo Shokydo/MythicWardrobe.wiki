@@ -38,7 +38,8 @@ plugins/MythicWardrobe/
 | `inventory-trigger.enabled` | `true` | Открывать гардероб кликом по ванильным слотам брони |
 | `inventory-trigger.click-mode` | `"EMPTY_OR_RIGHT"` | `EMPTY_OR_RIGHT` / `ALWAYS` / `RIGHT_CLICK_ONLY` |
 | `inventory-trigger.smart-cursor-equip` | `true` | Надевать одежду с курсора сразу при клике на слот брони |
-| `inventory-trigger.right-click-quick-equip` | `true` | Надевать одежду/косметику ПКМ из хотбара |
+| `inventory-trigger.right-click-quick-equip` | `true` | Надевать 2D-одежду ПКМ из хотбара |
+| `inventory-trigger.disable-hand-right-click-armor-equip` | `true` | Запретить надевать броню (ванильную и 3D MythicArmors) через ПКМ в руке (основной и левой) |
 | `blocking.default-mode` | `"UNEQUIP"` | `UNEQUIP` / `PREVENT` / `HIDE` |
 | `blocking.locked-slot-material` | `"BARRIER"` | Иконка заблокированного слота в меню |
 | `blocking.inherit-clear-outer-regions` | `true` | Наследовать очистку 2-го слоя от заблокированных слоёв |

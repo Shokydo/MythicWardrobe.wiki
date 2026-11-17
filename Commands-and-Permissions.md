@@ -12,7 +12,8 @@
 | Право | По умолчанию | Описание |
 | :--- | :--- | :--- |
 | `mythicwardrobe.use` | `true` | Открытие гардероба (`/wardrobe`, `/wardrobe open`), переключение режима меню (`/wardrobe mode`), смена типа рук (`/wardrobe bodytype`) и клики по слотам брони в инвентаре. |
-| `mythicwardrobe.quickequip` | `true` | Быстрое надевание одежды ПКМ в воздухе из хотбара (`inventory-trigger.right-click-quick-equip: true`). |
+| `mythicwardrobe.quickequip` | `true` | Быстрое надевание 2D-одежды ПКМ в воздухе из хотбара (`inventory-trigger.right-click-quick-equip: true`). |
+| `mythicwardrobe.bypass.handequip` | `false` | Обход запрета на надевание брони через ПКМ в руке (`inventory-trigger.disable-hand-right-click-armor-equip: true`). |
 | `mythicwardrobe.web` | `true` | Получение одноразовой ссылки на встроенный тестовый веб-редактор (`/wardrobe web`). |
 | `mythicwardrobe.admin` | `op` | Все административные команды (`set`, `clear`, `reset`, `layers`, `tag`, `block`, `merge`, `buildheadpack`, `list`, `prewarm`, `reload`, `debug`, управление другими игроками). |
 
