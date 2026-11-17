@@ -85,7 +85,7 @@ plugins/MythicWardrobe/
 
 ### Я сам в F5 не вижу косметическую броню, а другие игроки видят
 1. Установите **PacketEvents** (`2.11+`) и убедитесь, что в `config.yml` стоит `cosmetic-armor.show-to-self: true`.
-2. Выйдите из режима **Creative** (в Survival / Adventure подмена пакетов для владельца работает; в Creative она намеренно отключена для защиты реальных предметов).
+2. Обновитесь до **v1.11.1+** — начиная с этой версии F5-отображение и 3D-промоушен работают одинаково и в **Survival**, и в **Creative** (с защитой слотов `CreativeArmorGuard` от удаления и перезаписи настоящей брони).
 
 ### Скины меняются медленно (~6 секунд на новый образ)
 1. Пропишите бесплатный API-ключ в `config.yml` → `mineskin.api-key` ([account.mineskin.org/keys](https://account.mineskin.org/keys)).
